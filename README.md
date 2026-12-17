@@ -55,8 +55,8 @@ An `ANTHROPIC_API_KEY` is required. The scraper will exit with a clear error mes
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/media_webscraper.git
-cd media_webscraper
+git clone https://github.com/Oscar-west/ki-media-scraper.git
+cd ki-media-scraper
 pip install -r requirements.txt
 ```
 
@@ -138,3 +138,5 @@ A full run with ~950 articles costs roughly **$1–2** in Claude API usage (arti
 | `--maks N` | Limit number of articles processed |
 
 ## License
+
+MIT. See the LICENSE file.
